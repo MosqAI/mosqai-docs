@@ -14,6 +14,7 @@ database meaning), the agreement lives **here** first, and code follows.
 | [workflow.md](workflow.md) | Branching, commits, pull requests, and how the team works in parallel without conflicts |
 | [roadmap.md](roadmap.md) | Milestones in order, and the issues each one breaks into |
 | [contracts/mqtt.md](contracts/mqtt.md) | MQTT topics and payloads between ESP32 and backend (**draft — must be agreed by the core team**) |
+| [contracts/camera-http.md](contracts/camera-http.md) | How camera traps send pictures to the backend (**draft**) |
 | [decisions/](decisions/) | Architecture Decision Records (ADRs) |
 
 ## Contributing
